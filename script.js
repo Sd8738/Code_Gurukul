@@ -296,7 +296,7 @@ function openSuccessModal(studentName, courseTitle) {
   // Update success description
   const successDesc = document.querySelector('#successModal p');
   if (successDesc) {
-    successDesc.innerHTML = `Thank you, <span style="font-weight:600; color:var(--text-primary);">${studentName}</span>! Your application for <strong>${courseTitle}</strong> has been logged.<br><br>The founders will review your details and contact you shortly.;
+    successDesc.innerHTML = `Thank you, <span style="font-weight:600; color:var(--text-primary);">${studentName}</span>! Your application for <strong>${courseTitle}</strong> has been logged.<br><br>The founders will review your details and contact you shortly.`;
   }
   
   document.getElementById('successModal').classList.add('active');
