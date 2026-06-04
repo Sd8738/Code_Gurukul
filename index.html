@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Gurukul - Master Programming with Practical Learning</title>
+  <meta name="description" content="Learn Python, C Programming, Web Development, DSA, and Prompt Engineering for just ₹2000/student. Beginner friendly, unlimited learning, practical projects.">
+  
+  <!-- SEO & OpenGraph -->
+  <meta property="og:title" content="Code Gurukul | Practical Coding Classes">
+  <meta property="og:description" content="Master Programming with Practical Learning. Admissions Open Now. Learn until you understand!">
+  <meta property="og:image" content="./logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Header & Navbar -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo-link">
+        <img src="logo.png" alt="Code Gurukul Logo" class="logo-img">
+        <span class="logo-text">Code Gurukul</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <a href="#admissions" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Enroll Now</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i> Admissions Open Now for New Batch!
+        </div>
+        <h1 class="hero-title">
+          Master Programming with <span>Practical Learning</span>
+        </h1>
+        <p class="hero-desc">
+          Unlock your coding potential at Code Gurukul. Get hands-on instruction, build real projects, and learn at your own pace. All core skills tailored for beginners.
+        </p>
+        <div class="hero-btns">
+          <a href="#courses" class="btn btn-primary">
+            Explore Courses <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#admissions" class="btn btn-outline">Get Free Consultation</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="glow-circle"></div>
+        <div class="ide-window">
+          <div class="ide-header">
+            <div class="ide-dots">
+              <div class="ide-dot"></div>
+              <div class="ide-dot"></div>
+              <div class="ide-dot"></div>
+            </div>
+            <div class="ide-title">welcome_to_guru.py</div>
+          </div>
+          <div class="ide-content" id="ide-content">
+            <div class="code-line"><span class="code-num">1</span><span class="code-text comment"># Code Gurukul Learning Hub</span></div>
+            <div class="code-line"><span class="code-num">2</span><span class="code-text"><span class="keyword">class</span> <span class="function">CodeGurukul</span>:</span></div>
+            <div class="code-line"><span class="code-num">3</span><span class="code-text">    <span class="keyword">def</span> <span class="function">__init__</span>(self):</span></div>
+            <div class="code-line"><span class="code-num">4</span><span class="code-text">        self.pricing = <span class="string">"₹2000 Per Student"</span></span></div>
+            <div class="code-line"><span class="code-num">5</span><span class="code-text">        self.focus = <span class="string">"Practical + Projects"</span></span></div>
+            <div class="code-line"><span class="code-num">6</span><span class="code-text">        self.time_limit = <span class="keyword">None</span>  <span class="code-comment"># Learn until you understand!</span></span></div>
+            <div class="code-line"><span class="code-num">7</span><span class="code-text"></span></div>
+            <div class="code-line"><span class="code-num">8</span><span class="code-text">    <span class="keyword">def</span> <span class="function">start_learning</span>(self):</span></div>
+            <div class="code-line"><span class="code-num">9</span><span class="code-text">        courses = [</span></div>
+            <div class="code-line"><span class="code-num">10</span><span class="code-text">            <span class="string">"Python"</span>, <span class="string">"C Lang"</span>, <span class="string">"Web Dev"</span>, </span></div>
+            <div class="code-line"><span class="code-num">11</span><span class="code-text">            <span class="string">"DSA"</span>, <span class="string">"Prompt Engineering"</span></span></div>
+            <div class="code-line"><span class="code-num">12</span><span class="code-text">        ]</span></div>
+            <div class="code-line"><span class="code-num">13</span><span class="code-text">        <span class="keyword">for</span> course <span class="keyword">in</span> courses:</span></div>
+            <div class="code-line"><span class="code-num">14</span><span class="code-text">            print(f<span class="string">"Mastering {course} with hands-on labs!"</span>)</span></div>
+            <div class="code-line"><span class="code-num">15</span><span class="code-text"></span></div>
+            <div class="code-line"><span class="code-num">16</span><span class="code-text"><span class="comment"># Press Play to run your path...</span></span></div>
+            <div class="code-line"><span class="code-num">17</span><span class="code-text">student = CodeGurukul()</span></div>
+            <div class="code-line"><span class="code-num">18</span><span class="code-text">student.start_learning()</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses" id="courses">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Featured Classes</span>
+        <h2 class="section-title">Courses We Offer</h2>
+        <p class="section-desc">Choose from our curated curricula designed to take you from writing your first line of code to building production-ready software.</p>
+      </div>
+      
+      <div class="courses-grid" id="courses-grid">
+        <!-- Python -->
+        <div class="course-card glass" data-course="python">
+          <div class="course-header">
+            <div class="course-icon-wrapper icon-python">
+              <i data-lucide="terminal"></i>
+            </div>
+            <span class="course-tag">Beginner Friendly</span>
+          </div>
+          <h3>Python Programming</h3>
+          <p class="course-desc">Master Python basics, logic, file handling, and automation. Perfect for absolute beginners starting their coding path.</p>
+          <div class="course-footer">
+            <div class="course-info">
+              <span class="course-label">FEE</span>
+              <span class="course-value">₹2000 (Flat)</span>
+            </div>
+            <button class="course-btn" onclick="openCourseDetails('python')">View Syllabus</button>
+          </div>
+        </div>
+
+        <!-- C Programming -->
+        <div class="course-card glass" data-course="c">
+          <div class="course-header">
+            <div class="course-icon-wrapper icon-c">
+              <i data-lucide="cpu"></i>
+            </div>
+            <span class="course-tag">Core Fundamentals</span>
+          </div>
+          <h3>C Programming</h3>
+          <p class="course-desc">Build a strong base in programming. Learn pointers, memory allocation, logic structuring, and compiler operations.</p>
+          <div class="course-footer">
+            <div class="course-info">
+              <span class="course-label">FEE</span>
+              <span class="course-value">₹2000 (Flat)</span>
+            </div>
+            <button class="course-btn" onclick="openCourseDetails('c')">View Syllabus</button>
+          </div>
+        </div>
+
+        <!-- Web Development -->
+        <div class="course-card glass" data-course="web">
+          <div class="course-header">
+            <div class="course-icon-wrapper icon-web">
+              <i data-lucide="globe"></i>
+            </div>
+            <span class="course-tag">Project Focused</span>
+          </div>
+          <h3>Web Development</h3>
+          <p class="course-desc">Learn HTML, CSS, JavaScript, responsive designs, and deploy your live interactive web projects to the cloud.</p>
+          <div class="course-footer">
+            <div class="course-info">
+              <span class="course-label">FEE</span>
+              <span class="course-value">₹2000 (Flat)</span>
+            </div>
+            <button class="course-btn" onclick="openCourseDetails('web')">View Syllabus</button>
+          </div>
+        </div>
+
+        <!-- DSA -->
+        <div class="course-card glass" data-course="dsa">
+          <div class="course-header">
+            <div class="course-icon-wrapper icon-dsa">
+              <i data-lucide="git-branch"></i>
+            </div>
+            <span class="course-tag">Problem Solving</span>
+          </div>
+          <h3>Data Structures & Algorithms (DSA)</h3>
+          <p class="course-desc">Ace your analytical thinking. Cover arrays, lists, trees, graphs, sorting, searching, and optimize code efficiency.</p>
+          <div class="course-footer">
+            <div class="course-info">
+              <span class="course-label">FEE</span>
+              <span class="course-value">₹2000 (Flat)</span>
+            </div>
+            <button class="course-btn" onclick="openCourseDetails('dsa')">View Syllabus</button>
+          </div>
+        </div>
+
+        <!-- Prompt Engineering -->
+        <div class="course-card glass" data-course="prompt">
+          <div class="course-header">
+            <div class="course-icon-wrapper icon-prompt">
+              <i data-lucide="wand-2"></i>
+            </div>
+            <span class="course-tag">Modern & AI</span>
+          </div>
+          <h3>Prompt Engineering</h3>
+          <p class="course-desc">Leverage modern AI tools. Learn prompt patterns, contextual formatting, system prompts, and automate workflows with LLMs.</p>
+          <div class="course-footer">
+            <div class="course-info">
+              <span class="course-label">FEE</span>
+              <span class="course-value">₹2000 (Flat)</span>
+            </div>
+            <button class="course-btn" onclick="openCourseDetails('prompt')">View Syllabus</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Special Features</h2>
+        <p class="section-desc">We build learning systems centered around our students' needs, comfort, and financial ease.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1: Pricing -->
+        <div class="feature-card feature-pricing">
+          <div class="feature-icon-box">
+            <i data-lucide="indian-rupee"></i>
+          </div>
+          <div class="feature-details">
+            <h3>Only ₹2000 Per Student</h3>
+            <p>High-quality coding instructions priced affordably so that every student can access world-class computer science mentorship without burden.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2: Learn Until You Understand -->
+        <div class="feature-card feature-no-limit">
+          <div class="feature-icon-box">
+            <i data-lucide="clock"></i>
+          </div>
+          <div class="feature-details">
+            <h3>Learn Until You Understand</h3>
+            <p>No strict deadlines or rush. If you don't get a concept, we stay on it with you. Take your time to build a robust coding intuition without limits.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3: Practical & Project Based -->
+        <div class="feature-card feature-practical">
+          <div class="feature-icon-box">
+            <i data-lucide="code-2"></i>
+          </div>
+          <div class="feature-details">
+            <h3>Practical + Project Based</h3>
+            <p>We do not believe in rote memorization. You will code from day one, completing quizzes, labs, and building deployable real-world applications.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4: Beginner Friendly -->
+        <div class="feature-card feature-beginner">
+          <div class="feature-icon-box">
+            <i data-lucide="users"></i>
+          </div>
+          <div class="feature-details">
+            <h3>Beginner Friendly Teaching</h3>
+            <p>Zero coding experience required. We explain abstract concepts using concrete real-world comparisons, starting right from the absolute basics.</p>
+          </div>
+        </div>
+
+        <!-- Feature 5: Limited Batch Size -->
+        <div class="feature-card feature-batch">
+          <div class="feature-icon-box">
+            <i data-lucide="layout-grid"></i>
+          </div>
+          <div class="feature-details">
+            <h3>Limited Batch Size</h3>
+            <p>We keep our classes compact to ensure every single student receives personalized guidance, direct feedback, and immediate doubt clearance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions section & inquiry form -->
+  <section class="admissions" id="admissions">
+    <div class="container admissions-layout">
+      <div class="admissions-text">
+        <span class="section-tag">Take Action</span>
+        <h2>Ready to Code? Start Your Journey Today.</h2>
+        <p>Submit your inquiry below, and our class coordinator will get in touch with you within 24 hours to guide you on the next batch schedule, timings, and custom plans.</p>
+        
+        <div class="admissions-highlights">
+          <div class="highlight-item">
+            <div class="highlight-check">
+              <i data-lucide="check"></i>
+            </div>
+            <div>
+              <h4>Immediate Batch Allotments</h4>
+              <p>Sign up to lock your seat in our upcoming cohort.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-check">
+              <i data-lucide="check"></i>
+            </div>
+            <div>
+              <h4>Flat pricing model</h4>
+              <p>No hidden charges, registration costs, or material fees.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-check">
+              <i data-lucide="check"></i>
+            </div>
+            <div>
+              <h4>Flexible Batches</h4>
+              <p>Weekend and weekday slots available for both students and workers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="form-wrapper glass" id="form-wrapper">
+        <h3 class="form-title">Admissions Open Now</h3>
+        <p class="form-subtitle">Fill in the fields below to submit an inquiry.</p>
+        
+        <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="studentName">Full Name *</label>
+              <input type="text" id="studentName" class="form-control" placeholder="E.g. Vivek Kumar" required>
+            </div>
+            <div class="form-group">
+              <label for="studentEmail">Email Address *</label>
+              <input type="email" id="studentEmail" class="form-control" placeholder="E.g. vivek@gmail.com" required>
+            </div>
+            <div class="form-group">
+              <label for="studentPhone">Phone Number *</label>
+              <input type="tel" id="studentPhone" class="form-control" placeholder="E.g. +91 98765 43210" required>
+            </div>
+            <div class="form-group">
+              <label for="selectedCourse">Select Course *</label>
+              <select id="selectedCourse" class="form-control" required>
+                <option value="" disabled selected>Choose a course</option>
+                <option value="python">Python Programming (₹2000)</option>
+                <option value="c">C Programming (₹2000)</option>
+                <option value="web">Web Development (₹2000)</option>
+                <option value="dsa">Data Structures & Algorithms (₹2000)</option>
+                <option value="prompt">Prompt Engineering (₹2000)</option>
+              </select>
+            </div>
+            <div class="form-group form-group-full">
+              <label for="studentMessage">Additional Message or Questions (Optional)</label>
+              <textarea id="studentMessage" class="form-control" placeholder="E.g. I want to know about weekend timings..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-secondary" style="width: 100%;">
+            Submit Application <i data-lucide="send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Student Stories</span>
+        <h2 class="section-title">What Our Students Say</h2>
+        <p class="section-desc">Real stories from students who started from scratch and built strong technical paths.</p>
+      </div>
+      
+      <div class="testimonials-slider">
+        <!-- Review 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+            </div>
+            <p class="testimonial-text">
+              "The practical labs are amazing. The pricing of ₹2000 is unbelievable for this level of personal guidance. I understood pointers for the first time in C!"
+            </p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">AK</div>
+            <div class="user-info">
+              <h4>Amit Kumar</h4>
+              <p>C Programming Student</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+            </div>
+            <p class="testimonial-text">
+              "As a non-tech student, I was terrified of coding. The instructor's beginner-friendly comparisons helped me grasp loops and functions instantly. 10/10 recommendation."
+            </p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">PP</div>
+            <div class="user-info">
+              <h4>Pooja Patel</h4>
+              <p>Python Programming Graduate</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+              <i data-lucide="star" style="fill: #fbbf24;"></i>
+            </div>
+            <p class="testimonial-text">
+              "We actually deploy live websites. It's project-focused and the teacher keeps explaining concepts until you understand. Zero hurry."
+            </p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">RD</div>
+            <div class="user-info">
+              <h4>Rohan Das</h4>
+              <p>Web Development Student</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="cta-banner">
+    <div class="container cta-container">
+      <h2 class="cta-title">Start Your Coding Journey Today</h2>
+      <p class="cta-desc">Join Code Gurukul and master programming with hands-on practice. Get personal mentorship for only ₹2000.</p>
+      <div class="cta-btn-wrapper">
+        <a href="#admissions" class="btn btn-primary">Enroll Now</a>
+        <a href="#courses" class="btn btn-outline" style="border-color: rgba(255,255,255,0.4); color: white;">Explore Syllabus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col footer-logo-desc">
+        <a href="#" class="logo-link">
+          <img src="logo.png" alt="Code Gurukul Logo" class="logo-img">
+          <span class="logo-text">Code Gurukul</span>
+        </a>
+        <p class="footer-desc">Master programming with practical, project-based classes. Highly affordable, beginner-friendly, and student-focused education.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Courses</h4>
+        <ul class="footer-links">
+          <li><a href="#courses">Python Programming</a></li>
+          <li><a href="#courses">C Programming</a></li>
+          <li><a href="#courses">Web Development</a></li>
+          <li><a href="#courses">Data Structures (DSA)</a></li>
+          <li><a href="#courses">Prompt Engineering</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Special Features</a></li>
+          <li><a href="#admissions">Admissions Inquiry</a></li>
+          <li><a href="#testimonials">Student Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-links" style="color: var(--text-secondary);">
+          <li style="display: flex; align-items: center; gap: 8px;">
+            <i data-lucide="phone" style="width: 16px; height: 16px; flex-shrink: 0; color: var(--accent-primary);"></i>
+            <span>+91 98765 43210</span>
+          </li>
+          <li style="display: flex; align-items: center; gap: 8px;">
+            <i data-lucide="mail" style="width: 16px; height: 16px; flex-shrink: 0; color: var(--accent-primary);"></i>
+            <span>contact@codegurukul.com</span>
+          </li>
+          <li style="display: flex; align-items: center; gap: 8px;">
+            <i data-lucide="map-pin" style="width: 16px; height: 16px; flex-shrink: 0; color: var(--accent-primary);"></i>
+            <span>Opposite Central Library, Main Road, India</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Code Gurukul. All rights reserved. Made for practical builders.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#" class="social-link" aria-label="Linkedin"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Course Syllabus Details Modal -->
+  <div class="modal-overlay" id="courseModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalCourseTitle">
+          <i data-lucide="terminal" id="modalCourseIcon" class="icon-python"></i>
+          <span>Course Title</span>
+        </h3>
+        <button class="modal-close" onclick="closeCourseModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modalCourseContent">
+        <!-- Syllabus content loaded dynamically -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="closeCourseModal()">Close</button>
+        <button class="btn btn-primary" onclick="enrollFromModal()">Enroll Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inquiry Success Modal -->
+  <div class="modal-overlay success-modal" id="successModal">
+    <div class="modal-container" style="max-width: 450px;">
+      <div class="modal-body">
+        <div class="success-icon">
+          <i data-lucide="check-circle-2"></i>
+        </div>
+        <h3 style="font-size: 1.5rem; font-weight: 700;">Inquiry Submitted!</h3>
+        <p style="color: var(--text-secondary); line-height: 1.5;">Thank you, <span id="successStudentName" style="font-weight:600; color:var(--text-primary);">Student</span>! Your inquiry for <strong id="successCourseName">Course</strong> has been successfully received. We will call you soon.</p>
+        <button class="btn btn-primary" onclick="closeSuccessModal()" style="margin-top: 10px; width: 100%;">Got it, thanks!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK (Compat Version) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

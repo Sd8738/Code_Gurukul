@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Code Gurukul Admissions</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="admin-body">
+
+  <!-- Header -->
+  <header class="admin-header">
+    <div class="container admin-nav">
+      <a href="index.html" class="admin-logo">
+        <i data-lucide="arrow-left" style="color: var(--accent-primary);"></i>
+        <img src="logo.png" alt="Logo" class="logo-img" style="height: 38px;">
+        <span style="color: var(--text-primary);">Code Gurukul Admin</span>
+      </a>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <a href="index.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">View Website</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container" style="padding-top: 40px; padding-bottom: 80px;">
+    
+    <div style="margin-bottom: 32px;">
+      <h1 style="font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px;">Admissions Dashboard</h1>
+      <p style="color: var(--text-secondary);">Manage, track, and update student inquiries submitted through the front website.</p>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="admin-stats">
+      <!-- Total -->
+      <div class="stat-card">
+        <div class="stat-info">
+          <h3 id="statTotalVal">0</h3>
+          <p>TOTAL INQUIRIES</p>
+        </div>
+        <div class="stat-icon stat-total">
+          <i data-lucide="users"></i>
+        </div>
+      </div>
+      <!-- Pending -->
+      <div class="stat-card">
+        <div class="stat-info">
+          <h3 id="statPendingVal">0</h3>
+          <p>PENDING REVIEW</p>
+        </div>
+        <div class="stat-icon stat-pending">
+          <i data-lucide="clock"></i>
+        </div>
+      </div>
+      <!-- Contacted -->
+      <div class="stat-card">
+        <div class="stat-info">
+          <h3 id="statContactedVal">0</h3>
+          <p>STUDENTS CONTACTED</p>
+        </div>
+        <div class="stat-icon stat-contacted">
+          <i data-lucide="check-circle"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Table Container -->
+    <div class="admin-table-container">
+      <div class="table-header-bar">
+        <h2 class="table-title">Recent Inquiries</h2>
+        
+        <div class="table-actions">
+          <input type="text" id="adminSearch" class="search-input" placeholder="Search by name, email..." oninput="filterInquiries()">
+          <button class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" onclick="exportToJSON()">
+            <i data-lucide="download" style="width: 14px; height: 14px;"></i> Export Data
+          </button>
+          <button id="seedDataBtn" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="generateMockData()">
+            Generate Mock Data
+          </button>
+        </div>
+      </div>
+
+      <div style="overflow-x: auto; width: 100%;">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Course Applied</th>
+              <th>Contact Details</th>
+              <th>Submitted Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="inquiriesTableBody">
+            <!-- Populated via Javascript -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Empty State -->
+      <div id="tableEmptyState" style="display: none; text-align: center; padding: 60px 40px; background: var(--bg-secondary);">
+        <i data-lucide="inbox" style="width: 48px; height: 48px; color: var(--text-muted); margin-bottom: 16px; display: inline-block;"></i>
+        <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 8px;">No inquiries found</h3>
+        <p style="color: var(--text-secondary); max-width: 400px; margin: 0 auto 24px auto; font-size: 0.95rem;">There are currently no student inquiries logged. Go to the home page to submit a test inquiry, or generate mock inquiries using the button below.</p>
+        <button class="btn btn-primary" onclick="generateMockData()">
+          <i data-lucide="plus-circle" style="width: 16px; height: 16px;"></i> Load Mock Inquiries
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Firebase SDK (Compat Version) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+
+  <script src="admin.js"></script>
+</body>
+</html>
